@@ -1,0 +1,30 @@
+
+
+================================================
+   J Launcher  🤖  macOS
+================================================
+  Wake word    : "J"
+  Launches     : Brave Browser + VS Code
+  Clap window  : 0.5s between claps
+  Clap threshold: 350  (tuned for MacBook Air)
+  Auto-shutdown: Yes (after launch)
+================================================
+  💡 Run 'python neo_launcher.py --monitor' to tune threshold
+================================================
+
+  Initializing audio...
+
+  Audio device : [1] MacBook Air Microphone
+  Sample rate  : 48000 Hz
+
+  Clap detector : online
+  Voice listener : online
+
+  Say "J" then clap twice to launch apps...
+
+  ⏱  Will auto-shutdown in 30 minutes if unused
+
+
+  ⏰ Listening timeout reached. No command received.
+  Shutting down to save resources...
+

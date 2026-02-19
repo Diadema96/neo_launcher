@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+    <key>Label</key>
+    <string>com.jlauncher.wake</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/diadema/neo_launcher/venv/bin/python</string>
+        <string>/Users/diadema/neo_launcher/neo_launcher.py</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/diadema/neo_launcher</string>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/diadema/neo_launcher/logs/jlauncher.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/diadema/neo_launcher/logs/jlauncher.err</string>
+
+    <key>KeepAlive</key>
+    <false/>
+
+</dict>
+</plist>
